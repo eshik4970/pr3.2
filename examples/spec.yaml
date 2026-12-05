@@ -1,0 +1,4 @@
+- {op: LOAD, B: 3, C: 452}
+- {op: READ, B: 1, C: 16, D: 55}
+- {op: WRITE, B: 0, C: 632}
+- {op: 'NOT', B: 537, C: 651}

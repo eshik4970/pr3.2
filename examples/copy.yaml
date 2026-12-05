@@ -1,0 +1,13 @@
+- {op: LOAD, B: 0, C: 100}
+- {op: LOAD, B: 1, C: 12}
+- {op: WRITE, B: 1, C: 100}
+- {op: LOAD, B: 1, C: 34}
+- {op: WRITE, B: 1, C: 101}
+- {op: LOAD, B: 1, C: 56}
+- {op: WRITE, B: 1, C: 102}
+- {op: READ, B: 0, C: 2, D: 0}
+- {op: WRITE, B: 2, C: 200}
+- {op: READ, B: 0, C: 2, D: 1}
+- {op: WRITE, B: 2, C: 201}
+- {op: READ, B: 0, C: 2, D: 2}
+- {op: WRITE, B: 2, C: 202}
